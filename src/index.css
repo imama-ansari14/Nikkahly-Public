@@ -1,0 +1,23 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "DM Sans", sans-serif;
+  background: #fbf8f6;
+}
+
+/* Nikkahly themed scrollbar */
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #6f102e #f0e8e3;
+  }
+}
