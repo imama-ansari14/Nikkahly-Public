@@ -50,11 +50,6 @@ export default function Home() {
             initial="hidden"
             animate="show"
           >
-            <motion.div variants={reveal}>
-              <Eyebrow light>
-                NIKKAHLY MARRIAGE BUREAU
-              </Eyebrow>
-            </motion.div>
 
             <motion.h1 variants={reveal}>
               Find Your
@@ -62,24 +57,15 @@ export default function Home() {
               <em>Life Partner</em>
             </motion.h1>
 
-            <motion.p variants={reveal}>
-              WITH NIKKAHLY
-            </motion.p>
-
             <motion.div variants={reveal}>
               <Link
-                className="btn outline-gold"
+                className="btn outline-gold m-3"
                 to="/about"
               >
                 Explore More <ArrowRight />
               </Link>
             </motion.div>
           </motion.div>
-        </div>
-
-        <div className="hero-caption">
-          <span>01 — A THOUGHTFUL JOURNEY</span>
-          <span>MADE WITH CARE, FOR FAMILIES</span>
         </div>
 
         <div className="hero-heart">
@@ -118,8 +104,7 @@ export default function Home() {
           />
         </div>
 
-        <div className="about-strip-copy">
-          <Eyebrow>ABOUT NIKKAHLY</Eyebrow>
+        <div className="about-strip-copy ">
 
           <h2>
             A thoughtful start
@@ -136,21 +121,6 @@ export default function Home() {
           <Link className="btn wine" to="/about">
             Learn More <ArrowRight />
           </Link>
-        </div>
-
-        <div className="trust-points">
-          {highlights.map(([icon, label], index) => (
-            <motion.div
-              key={label}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.12 }}
-            >
-              <span>{icon}</span>
-              <b>{label}</b>
-            </motion.div>
-          ))}
         </div>
       </section>
 
@@ -169,9 +139,6 @@ export default function Home() {
           viewport={{ once: true }}
         >
           <motion.div variants={reveal}>
-            <Eyebrow light>
-              WE WOULD LOVE TO HEAR FROM YOU
-            </Eyebrow>
           </motion.div>
 
           <motion.h2 variants={reveal}>
@@ -200,12 +167,6 @@ export default function Home() {
         >
           <WhatsAppMiniForm />
         </motion.div>
-
-        <div className="home-social">
-          <b>Follow Us</b>
-          <SocialLinks light />
-          <span>Find us on social media</span>
-        </div>
       </section>
     </main>
   );
