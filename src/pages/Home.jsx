@@ -105,7 +105,6 @@ export default function Home() {
         </div>
 
         <div className="about-strip-copy ">
-
           <h2>
             A thoughtful start
             <br />

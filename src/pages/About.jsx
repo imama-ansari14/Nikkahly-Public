@@ -83,8 +83,6 @@ export default function About() {
             src="/flowers-detail.jpg"
             alt="Burgundy roses"
           />
-
-          <span>THE NIKKAHLY APPROACH</span>
         </motion.div>
 
         <motion.div
@@ -95,7 +93,6 @@ export default function About() {
           viewport={{ once: true }}
         >
           <motion.div variants={reveal}>
-            <Eyebrow>THE HEART OF NIKKAHLY</Eyebrow>
           </motion.div>
 
           <motion.h2 variants={reveal}>
@@ -123,8 +120,6 @@ export default function About() {
             className="signoff"
             variants={reveal}
           >
-            <Heart />
-            With care, from Nikkahly
           </motion.div>
         </motion.div>
       </section>
@@ -140,7 +135,6 @@ export default function About() {
               <em>thoughtfulness.</em>
             </>
           }
-          desc="A simple, personal approach — with respect at its heart."
         />
 
         <div className="steps">
