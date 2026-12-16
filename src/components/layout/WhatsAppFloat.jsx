@@ -1,4 +1,3 @@
-
 import { motion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
 import { getWhatsAppUrl } from "../../utils/whatsapp";
@@ -17,7 +16,6 @@ export default function WhatsAppFloat() {
       whileHover={{ scale: 1.08, y: -3 }}
     >
       <MessageCircle />
-      <span>Chat with us</span>
     </motion.a>
   );
 }
