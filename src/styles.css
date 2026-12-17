@@ -405,6 +405,39 @@ button {
 .about-strip-copy .btn {
   padding: 11px 20px;
 }
+.about-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+  width: 100%;
+}
+
+.about-collage {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.about-strip-copy {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .about-strip {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-collage,
+  .about-strip-copy {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
 .trust-points {
   display: flex;
   justify-content: space-between;

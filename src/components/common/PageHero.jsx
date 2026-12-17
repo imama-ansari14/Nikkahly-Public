@@ -47,6 +47,7 @@ export default function PageHero({ tag, title, desc }) {
           {currentPage}
         </motion.div>
       </motion.div>
+      
     </section>
   );
 }
