@@ -1,4 +1,3 @@
-
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ChevronRight } from "lucide-react";
@@ -19,27 +18,18 @@ const stagger = {
 };
 
 export default function PageHero({ tag, title, desc }) {
-  const currentPage =
-    tag === "GET IN TOUCH" ? "Contact" : "About";
+  const currentPage = tag === "GET IN TOUCH" ? "Contact" : "About";
 
   return (
     <section className="page-hero">
-      <motion.div
-        initial="hidden"
-        animate="show"
-        variants={stagger}
-      >
+      <motion.div initial="hidden" animate="show" variants={stagger}>
         <motion.div variants={reveal}>
           <Eyebrow>{tag}</Eyebrow>
         </motion.div>
 
-        <motion.h1 variants={reveal}>
-          {title}
-        </motion.h1>
+        <motion.h1 variants={reveal}>{title}</motion.h1>
 
-        <motion.p variants={reveal}>
-          {desc}
-        </motion.p>
+        <motion.p variants={reveal}>{desc}</motion.p>
 
         <motion.div className="crumb" variants={reveal}>
           <Link to="/">Home</Link>
@@ -47,7 +37,6 @@ export default function PageHero({ tag, title, desc }) {
           {currentPage}
         </motion.div>
       </motion.div>
-      
     </section>
   );
 }
